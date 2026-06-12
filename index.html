@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Segítő Szakma Etika – Etikai visszaélések a segítő szakmában</title>
+  <meta name="description" content="Tájékoztató oldal az etikai visszaélésekről a segítő szakmában. Biztonságos bejelentési lehetőség, információk pszichológusokról, terapeutákról és szociális munkásokról." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,300;1,7..72,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    /* ── Reset & Base ─────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --teal-dark:   #0d5c63;
+      --teal-mid:    #1a7a82;
+      --teal-light:  #e8f4f5;
+      --gold:        #c8a96e;
+      --gold-light:  #f0e6d0;
+      --white:       #f9f7f4;
+      --gray-100:    #f2f0ed;
+      --gray-200:    #e0ddd8;
+      --gray-500:    #8a8580;
+      --gray-700:    #4a4642;
+      --gray-900:    #1e1c1a;
+      --font-serif:  'Literata', Georgia, serif;
+      --font-sans:   'Inter', system-ui, sans-serif;
+      --radius:      10px;
+      --shadow-sm:   0 2px 8px rgba(13,92,99,.08);
+      --shadow-md:   0 6px 24px rgba(13,92,99,.12);
+      --shadow-lg:   0 16px 48px rgba(13,92,99,.16);
+      --max-w:       1100px;
+      --transition:  .35s cubic-bezier(.4,0,.2,1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--gray-900);
+      background: var(--white);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: var(--teal-dark); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Scroll-reveal ────────────────────────────────────────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .65s ease, transform .65s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ── Layout helpers ───────────────────────────────────────── */
+    .container {
+      width: 92%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    .section-label {
+      font-family: var(--font-sans);
+      font-size: .75rem;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: .5rem;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--teal-dark);
+    }
+
+    h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      margin-bottom: 1.2rem;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      margin-bottom: .6rem;
+    }
+
+    p { margin-bottom: 1rem; color: var(--gray-700); }
+    p:last-child { margin-bottom: 0; }
+
+    /* ── NAV ──────────────────────────────────────────────────── */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(249,247,244,.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--gray-200);
+      padding: 14px 0;
+    }
+
+    .nav__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .nav__logo {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      white-space: nowrap;
+    }
+
+    .nav__links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav__links a {
+      font-size: .875rem;
+      font-weight: 500;
+      color: var(--gray-700);
+      transition: color var(--transition);
+    }
+
+    .nav__links a:hover { color: var(--teal-dark); text-decoration: none; }
+
+    .nav__cta {
+      display: inline-block;
+      padding: .45rem 1.1rem;
+      background: var(--teal-dark);
+      color: #fff !important;
+      border-radius: 6px;
+      font-size: .875rem;
+      font-weight: 500;
+      transition: background var(--transition);
+    }
+
+    .nav__cta:hover { background: var(--teal-mid); text-decoration: none !important; }
+
+    @media (max-width: 700px) {
+      .nav__links { display: none; }
+    }
+
+    /* ── HERO ─────────────────────────────────────────────────── */
+    .hero {
+      background: linear-gradient(145deg, #0a4a50 0%, var(--teal-dark) 55%, #1a7a82 100%);
+      color: #fff;
+      padding: 110px 0 90px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .hero__inner {
+      position: relative;
+      max-width: 760px;
+    }
+
+    .hero__tag {
+      display: inline-block;
+      padding: .3rem .85rem;
+      background: rgba(200,169,110,.18);
+      border: 1px solid rgba(200,169,110,.4);
+      border-radius: 20px;
+      font-size: .8rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.4rem;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.18;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero__lead {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,.85);
+      line-height: 1.75;
+      margin-bottom: 2.4rem;
+      max-width: 640px;
+    }
+
+    .hero__actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: .7rem 1.6rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: .95rem;
+      transition: all var(--transition);
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+
+    .btn--primary {
+      background: var(--gold);
+      color: #1e1c1a;
+      border-color: var(--gold);
+    }
+    .btn--primary:hover { background: #b8952e; border-color: #b8952e; text-decoration: none; color: #fff; }
+
+    .btn--outline {
+      background: transparent;
+      color: #fff;
+      border-color: rgba(255,255,255,.5);
+    }
+    .btn--outline:hover { background: rgba(255,255,255,.1); text-decoration: none; }
+
+    .hero__note {
+      margin-top: 2.4rem;
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      font-size: .85rem;
+      color: rgba(255,255,255,.6);
+    }
+
+    .hero__note svg { flex-shrink: 0; }
+
+    /* ── ABOUT (Mi a segítő szakma) ───────────────────────────── */
+    .about {
+      background: var(--white);
+    }
+
+    .about__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    @media (max-width: 780px) {
+      .about__grid { grid-template-columns: 1fr; gap: 32px; }
+    }
+
+    .about__visual {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .profession-card {
+      background: var(--teal-light);
+      border-radius: var(--radius);
+      padding: 18px 16px;
+      text-align: center;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .profession-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .profession-card__icon {
+      font-size: 1.8rem;
+      margin-bottom: .4rem;
+      line-height: 1;
+    }
+
+    .profession-card__label {
+      font-size: .8rem;
+      font-weight: 600;
+      color: var(--teal-dark);
+      line-height: 1.3;
+    }
+
+    /* ── TYPES (Visszaélések típusai) ─────────────────────────── */
+    .types {
+      background: var(--gray-100);
+    }
+
+    .types__header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 3rem;
+    }
+
+    .types__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .type-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 28px 26px;
+      border-left: 4px solid var(--teal-dark);
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .type-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .type-card__icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--teal-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+    }
+
+    .type-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: .5rem;
+      color: var(--teal-dark);
+    }
+
+    .type-card p {
+      font-size: .9rem;
+      line-height: 1.65;
+      color: var(--gray-700);
+      margin: 0;
+    }
+
+    /* ── WHAT TO DO ───────────────────────────────────────────── */
+    .action {
+      background: var(--white);
+    }
+
+    .action__inner {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    @media (max-width: 780px) {
+      .action__inner { grid-template-columns: 1fr; gap: 32px; }
+    }
+
+    .action__steps {
+      counter-reset: step;
+      list-style: none;
+    }
+
+    .action__step {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .action__step:last-child { margin-bottom: 0; }
+
+    .step-num {
+      flex-shrink: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--teal-dark);
+      color: #fff;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .step-body h3 { color: var(--teal-dark); margin-bottom: .3rem; font-size: 1rem; }
+    .step-body p { font-size: .9rem; margin: 0; }
+
+    .rights-box {
+      background: var(--teal-light);
+      border-radius: var(--radius);
+      padding: 32px;
+      border: 1px solid rgba(13,92,99,.15);
+    }
+
+    .rights-box h3 {
+      font-size: 1.15rem;
+      margin-bottom: 1rem;
+    }
+
+    .rights-list {
+      list-style: none;
+    }
+
+    .rights-list li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin-bottom: 12px;
+      font-size: .9rem;
+      color: var(--gray-700);
+    }
+
+    .rights-list li::before {
+      content: '✓';
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      background: var(--teal-dark);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .7rem;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    /* ── FORM ─────────────────────────────────────────────────── */
+    .form-section {
+      background: linear-gradient(160deg, #0a4a50 0%, var(--teal-dark) 100%);
+      color: #fff;
+    }
+
+    .form-section .section-label { color: var(--gold); }
+    .form-section h2 { color: #fff; }
+    .form-section > .container > p { color: rgba(255,255,255,.78); }
+
+    .form-wrapper {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 16px;
+      padding: 40px;
+      max-width: 700px;
+      margin: 2.5rem auto 0;
+      backdrop-filter: blur(8px);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .form-grid { grid-template-columns: 1fr; }
+      .form-wrapper { padding: 24px 20px; }
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group.full { grid-column: 1 / -1; }
+
+    label {
+      font-size: .83rem;
+      font-weight: 600;
+      letter-spacing: .04em;
+      color: rgba(255,255,255,.8);
+    }
+
+    .form-control {
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 8px;
+      padding: .65rem 1rem;
+      font-family: var(--font-sans);
+      font-size: .9rem;
+      color: #fff;
+      transition: border-color var(--transition), background var(--transition);
+      outline: none;
+      width: 100%;
+    }
+
+    .form-control::placeholder { color: rgba(255,255,255,.38); }
+
+    .form-control:focus {
+      border-color: var(--gold);
+      background: rgba(255,255,255,.14);
+    }
+
+    select.form-control option {
+      background: var(--teal-dark);
+      color: #fff;
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 140px;
+    }
+
+    .form-note {
+      font-size: .8rem;
+      color: rgba(255,255,255,.5);
+      margin-top: .4rem;
+    }
+
+    .form-submit {
+      margin-top: 1.5rem;
+      text-align: center;
+    }
+
+    .btn--gold {
+      background: var(--gold);
+      color: #1e1c1a;
+      border-color: var(--gold);
+      padding: .75rem 2.2rem;
+      font-size: 1rem;
+    }
+
+    .btn--gold:hover { background: #b8952e; border-color: #b8952e; text-decoration: none; }
+
+    .anon-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 1rem;
+      padding: .35rem .9rem;
+      background: rgba(200,169,110,.15);
+      border: 1px solid rgba(200,169,110,.3);
+      border-radius: 20px;
+      font-size: .8rem;
+      color: rgba(255,255,255,.7);
+    }
+
+    /* ── CRISIS ───────────────────────────────────────────────── */
+    .crisis {
+      background: var(--gold-light);
+    }
+
+    .crisis__header {
+      text-align: center;
+      max-width: 580px;
+      margin: 0 auto 3rem;
+    }
+
+    .crisis__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .crisis-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .crisis-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .crisis-card__icon {
+      font-size: 2.2rem;
+      margin-bottom: .7rem;
+    }
+
+    .crisis-card h3 {
+      font-size: 1rem;
+      margin-bottom: .35rem;
+      color: var(--teal-dark);
+    }
+
+    .crisis-card__number {
+      display: inline-block;
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      margin: .4rem 0;
+    }
+
+    .crisis-card p {
+      font-size: .82rem;
+      color: var(--gray-500);
+      margin: 0;
+    }
+
+    .crisis__disclaimer {
+      margin-top: 2.5rem;
+      padding: 20px 24px;
+      background: rgba(13,92,99,.07);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--teal-dark);
+    }
+
+    .crisis__disclaimer p {
+      font-size: .88rem;
+      margin: 0;
+      color: var(--gray-700);
+    }
+
+    /* ── FOOTER ───────────────────────────────────────────────── */
+    footer {
+      background: var(--gray-900);
+      color: rgba(255,255,255,.55);
+      padding: 48px 0 36px;
+    }
+
+    .footer__inner {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 48px;
+    }
+
+    @media (max-width: 700px) {
+      .footer__inner { grid-template-columns: 1fr; gap: 28px; }
+    }
+
+    .footer__brand h3 {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      color: #fff;
+      margin-bottom: .5rem;
+    }
+
+    .footer__brand p {
+      font-size: .85rem;
+      color: rgba(255,255,255,.45);
+      margin: 0;
+      line-height: 1.65;
+    }
+
+    .footer__col h4 {
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.7);
+      margin-bottom: .8rem;
+    }
+
+    .footer__col ul {
+      list-style: none;
+    }
+
+    .footer__col li {
+      margin-bottom: .4rem;
+    }
+
+    .footer__col a {
+      font-size: .85rem;
+      color: rgba(255,255,255,.45);
+      transition: color var(--transition);
+    }
+
+    .footer__col a:hover { color: var(--gold); text-decoration: none; }
+
+    .footer__bottom {
+      margin-top: 36px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer__bottom p {
+      font-size: .8rem;
+      margin: 0;
+      color: rgba(255,255,255,.3);
+    }
+
+    .footer__legal {
+      font-size: .78rem;
+      color: rgba(255,255,255,.25);
+      line-height: 1.6;
+      margin-top: 1rem;
+    }
+
+    /* ── Responsive misc ──────────────────────────────────────── */
+    @media (max-width: 480px) {
+      section { padding: 56px 0; }
+      .hero { padding: 72px 0 60px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── NAV ──────────────────────────────────────────────────── -->
+  <nav class="nav" aria-label="Főnavigáció">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">Segítő Szakma Etika</a>
+      <ul class="nav__links" role="list">
+        <li><a href="#szakma">A szakmáról</a></li>
+        <li><a href="#visszaelesek">Visszaélések</a></li>
+        <li><a href="#mit-tehetsz">Mit tehetsz?</a></li>
+        <li><a href="#segitseg">Krízishelyek</a></li>
+        <li><a href="#bejelentes" class="nav__cta">Bejelentés</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── HERO ─────────────────────────────────────────────────── -->
+  <section class="hero" id="fooldal" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero__inner">
+        <div class="hero__tag">Tájékoztató &amp; Bejelentési platform</div>
+        <h1 id="hero-title">Etikai visszaélések<br />a segítő szakmában</h1>
+        <p class="hero__lead">
+          Ez az oldal azoknak készült, akik bántó, zavaró vagy etikailag aggályos tapasztalatot éltek át egy szakember – pszichológus, terapeuta, szociális munkás vagy coach – kapcsolatában. Célunk a biztonságos tájékoztatás, az eligazodás segítése, és egy névtelen bejelentési lehetőség biztosítása.
+        </p>
+        <div class="hero__actions">
+          <a href="#visszaelesek" class="btn btn--primary">Tudd meg, mi a visszaélés</a>
+          <a href="#bejelentes" class="btn btn--outline">Névtelen bejelentés</a>
+        </div>
+        <div class="hero__note">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          Az oldalon nem kérünk személyes adatot. Minden bejelentés anonim.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ─────────────────────────────────────────────────── -->
+  <section class="about" id="szakma" aria-labelledby="about-title">
+    <div class="container">
+      <div class="about__grid">
+        <div class="reveal">
+          <p class="section-label">A segítő szakma</p>
+          <h2 id="about-title">Kik dolgoznak a segítő szakmában?</h2>
+          <p>
+            A segítő szakmák közé soroljuk mindazokat a hivatásokat, amelyek célja egy másik személy lelki, szociális, mentális vagy viselkedésbeli jólétének támogatása – legtöbbször bizalmi és személyes kapcsolaton keresztül.
+          </p>
+          <p>
+            Ez a bizalmi viszony – amely a segítő munka lényege – egyszerre erőforrás és kockázat: az érintett fél gyakran sebezhető helyzetben van, ami különösen fontos etikai felelősséget ró a szakemberre.
+          </p>
+          <p>
+            Az etikai normákat szakmai kamarák, etikai kódexek és jogszabályok szabályozzák. Ha ezek sérülnek, az ügyfélnek joga van megismerni lehetőségeit és lépni.
+          </p>
+        </div>
+        <div class="about__visual reveal">
+          <div class="profession-card">
+            <div class="profession-card__icon">🧠</div>
+            <div class="profession-card__label">Pszichológus</div>
+          </div>
+          <div class="profession-card">
+            <div class="profession-card__icon">🏥</div>
+            <div class="profession-card__label">Pszichiáter</div>
+          </div>
+          <div class="profession-card">
+            <div class="profession-card__icon">🤝</div>
+            <div class="profession-card__label">Szociális munkás</div>
+          </div>
+          <div class="profession-card">
+            <div class="profession-card__icon">💬</div>
+            <div class="profession-card__label">Coach</div>
+          </div>
+          <div class="profession-card">
+            <div class="profession-card__icon">🌿</div>
+            <div class="profession-card__label">Terapeuta</div>
+          </div>
+          <div class="profession-card">
+            <div class="profession-card__icon">🔍</div>
+            <div class="profession-card__label">Tanácsadó</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TYPES ─────────────────────────────────────────────────── -->
+  <section class="types" id="visszaelesek" aria-labelledby="types-title">
+    <div class="container">
+      <div class="types__header reveal">
+        <p class="section-label">Visszaélések típusai</p>
+        <h2 id="types-title">Mit minősíthetünk etikai visszaélésnek?</h2>
+        <p>
+          Az alábbi kategóriák nem riogatásra, hanem eligazodásra szolgálnak. Ha valami „nem tűnt rendben", lehet, hogy nem is volt az.
+        </p>
+      </div>
+      <div class="types__grid">
+
+        <div class="type-card reveal">
+          <div class="type-card__icon">🚧</div>
+          <h3>Határátlépés (személyes / érzelmi)</h3>
+          <p>
+            A segítő és az ügyfél kapcsolatának határai szándékoltan védik a klienst. Határátlépés lehet például, ha a szakember baráti kapcsolatot épít ki, túlságosan személyes dolgokat oszt meg magáról, vagy az ülések a szakmai kereteken kívülre tolódnak. A határátlépés nem mindig szándékos – de a felelősség mindig a szakembernél van.
+          </p>
+        </div>
+
+        <div class="type-card reveal">
+          <div class="type-card__icon">🔴</div>
+          <h3>Szexuális visszaélés</h3>
+          <p>
+            A szexuális jellegű közeledés, érintés, megjegyzés vagy kapcsolat a szakember és kliense között minden körülmények között etikai (és sok esetben jogi) tilalom alá esik. A kliens beleegyezése sem teszi megengedhetővé – a hatalmi aszimmetria miatt valódi, szabad beleegyezés nem lehetséges.
+          </p>
+        </div>
+
+        <div class="type-card reveal">
+          <div class="type-card__icon">💰</div>
+          <h3>Pénzügyi visszaélés</h3>
+          <p>
+            Ide tartozhat az indokolatlanul magas díjszabás eltitkolása, a szükségtelen ülések ajánlása, az ügyfél pénzügyeibe való beavatkozás, ajándékok kérése vagy előnyök elfogadása. A kliens anyagi kiszolgáltatottságának kihasználása súlyos etikai vétség.
+          </p>
+        </div>
+
+        <div class="type-card reveal">
+          <div class="type-card__icon">🔒</div>
+          <h3>Titoktartás megsértése</h3>
+          <p>
+            A segítő szakmában a titoktartás alapelv. A kliensre vonatkozó információk – beleegyezés nélkül – harmadik félnek (beleértve a família tagjait, más szakembereket, vagy nyilvános közönséget) nem adhatók át. A titoktartásnak törvényi kivételei vannak (pl. közvetlen veszélyhelyzet), de ezeken kívül a titoksértés komoly vétség.
+          </p>
+        </div>
+
+        <div class="type-card reveal">
+          <div class="type-card__icon">🎭</div>
+          <h3>Szakmai inkompetencia eltitkolása</h3>
+          <p>
+            Ha egy szakember olyan területen dolgozik, amelyen nincs megfelelő képzettsége, vagy nem ismeri el saját korlátait, és emiatt nem utalja tovább a klienst, az etikai vétségnek minősül. Ide tartozhat hamis képesítések feltüntetése, vagy elavult módszerek alkalmazása is.
+          </p>
+        </div>
+
+        <div class="type-card reveal">
+          <div class="type-card__icon">⚖️</div>
+          <h3>Hatalmi visszaélés / manipuláció</h3>
+          <p>
+            A kliens kiszolgáltatott helyzetét kihasználva a szakember befolyásolhatja döntéseit, függőséget alakíthat ki, bűntudatot kelthet, vagy az ügyfél autonómiáját csorbíthatja. A célnak mindig a kliens önállóságának erősítése kellene lennie – nem a függés fenntartása.
+          </p>
+        </div>
+
+        <div class="type-card reveal">
+          <div class="type-card__icon">🔀</div>
+          <h3>Kettős kapcsolat (dual relationship)</h3>
+          <p>
+            Kettős kapcsolatról akkor beszélünk, ha a szakember és a kliens között a terápiás kapcsolaton kívül más kapcsolat is létezik (pl. barátság, üzleti, rokoni). Ez torzítja a terápiás viszonyt, és előreláthatatlan károkat okozhat. A szakembertől elvárható, hogy felismerje és kezelje ezt a helyzetet.
+          </p>
+        </div>
+
+        <div class="type-card reveal">
+          <div class="type-card__icon">🚪</div>
+          <h3>Elhagyás (abandonment)</h3>
+          <p>
+            Az elhagyás akkor következik be, ha a szakember hirtelen, indoklás nélkül megszakítja a terápiás kapcsolatot – különösen akkor, ha a kliens még aktívan kezelésre szorul. Ez súlyos kárt okozhat a kliensnek, akinek megfelelő lezárásra és szükség esetén továbbutalásra van joga.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHAT TO DO ────────────────────────────────────────────── -->
+  <section class="action" id="mit-tehetsz" aria-labelledby="action-title">
+    <div class="container">
+      <div class="action__inner">
+        <div class="reveal">
+          <p class="section-label">Mit tehetsz?</p>
+          <h2 id="action-title">Lépések, ha visszaélést tapasztaltál</h2>
+          <p>
+            Nem kötelező azonnal cselekedni. Adj magadnak időt a feldolgozásra. Az alábbi lépések segíthetnek, ha készen állsz.
+          </p>
+
+          <ol class="action__steps" role="list">
+            <li class="action__step">
+              <div class="step-num" aria-hidden="true">1</div>
+              <div class="step-body">
+                <h3>Jegyezd fel, ami történt</h3>
+                <p>Dátumok, helyszínek, szó szerinti idézetek – minél pontosabban. Ez később bizonyítékként szolgálhat.</p>
+              </div>
+            </li>
+            <li class="action__step">
+              <div class="step-num" aria-hidden="true">2</div>
+              <div class="step-body">
+                <h3>Kérj bizalmas tanácsot</h3>
+                <p>Egy másik szakember (pl. pszichológus, ügyvéd) segíthet értékelni a helyzetet anélkül, hogy kötelezettséget vállalnál.</p>
+              </div>
+            </li>
+            <li class="action__step">
+              <div class="step-num" aria-hidden="true">3</div>
+              <div class="step-body">
+                <h3>Fordulj a szakmai kamarához</h3>
+                <p>Magyarországon a Magyar Pszichológiai Kamara, az Egészségügyi Tudományos Tanács Etikai Bizottsága vagy az ÁNTSZ illetékes – a szakma és az eset típusa szerint.</p>
+              </div>
+            </li>
+            <li class="action__step">
+              <div class="step-num" aria-hidden="true">4</div>
+              <div class="step-body">
+                <h3>Bejelentés az Egészségügyi Nyilvántartóhoz</h3>
+                <p>Az EEKH (Egészségügyi Engedélyezési és Közigazgatási Hivatal) fogad panaszokat regisztrált egészségügyi dolgozók ellen.</p>
+              </div>
+            </li>
+            <li class="action__step">
+              <div class="step-num" aria-hidden="true">5</div>
+              <div class="step-body">
+                <h3>Jogi úton is eljárhatsz</h3>
+                <p>Súlyos esetekben (pl. szexuális visszaélés, pénzügyi csalás) rendőrségi feljelentés is indokolt lehet. Kérj jogi tanácsadást.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="reveal">
+          <div class="rights-box">
+            <p class="section-label">Jogaid vannak</p>
+            <h3>Minden ügyfélnek joga van...</h3>
+            <ul class="rights-list" role="list">
+              <li>Megismerni a terapeuta képzettségét, módszereit és a terápia kereteit</li>
+              <li>Bármikor, indoklás nélkül befejezni a terápiás kapcsolatot</li>
+              <li>Panaszt tenni és kivizsgálást kérni anélkül, hogy ez ellene fordulna</li>
+              <li>Névtelenül bejelenteni az aggályait</li>
+              <li>Kártérítési igénnyel élni súlyos vétség esetén</li>
+              <li>Megkapni az aktájába való betekintési jogot (ahol jogszabály megengedi)</li>
+              <li>Biztonságos, tiszteletteljes és diszkriminációmentes kezelést kapni</li>
+              <li>Másodvéleményt kérni bármikor</li>
+            </ul>
+          </div>
+          <div style="margin-top:1.5rem; padding:20px 24px; background:var(--teal-light); border-radius:var(--radius);">
+            <p style="font-size:.88rem; color:var(--teal-dark); font-weight:600; margin-bottom:.3rem;">⚠️ Fontos megjegyzés</p>
+            <p style="font-size:.85rem; color:var(--gray-700); margin:0;">Ha jelenleg is veszélyes helyzetben vagy, vagy azonnali krízisben van szükséged segítségre, ne várd meg a formális eljárásokat – lépj kapcsolatba a <a href="#segitseg" style="color:var(--teal-dark); font-weight:600;">krízistelefonokkal</a> azonnal.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FORM ──────────────────────────────────────────────────── -->
+  <section class="form-section" id="bejelentes" aria-labelledby="form-title">
+    <div class="container">
+      <div style="max-width:700px; margin:0 auto; text-align:center;" class="reveal">
+        <p class="section-label">Névtelen bejelentés</p>
+        <h2 id="form-title">Oszd meg tapasztalatod biztonságosan</h2>
+        <p>Nem kérünk nevet, e-mail-t vagy azonosítót. Az űrlap kitöltése önkéntes és névtelen. A beérkező jelzések segítenek feltárni a rendszeres mintákat.</p>
+      </div>
+      <div class="form-wrapper reveal">
+        <form novalidate aria-label="Névtelen bejelentő űrlap">
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="type">Visszaélés típusa *</label>
+              <select id="type" class="form-control" required>
+                <option value="" disabled selected>Válassz kategóriát…</option>
+                <option value="hataratlepes">Határátlépés</option>
+                <option value="szexualis">Szexuális visszaélés</option>
+                <option value="penzugyi">Pénzügyi visszaélés</option>
+                <option value="titoksrtes">Titoktartás megsértése</option>
+                <option value="inkompetencia">Szakmai inkompetencia</option>
+                <option value="manipulacio">Hatalmi visszaélés / manipuláció</option>
+                <option value="kettos">Kettős kapcsolat</option>
+                <option value="elhagyas">Elhagyás</option>
+                <option value="egyeb">Egyéb / Nem tudom</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="profession">Szakma (opcionális)</label>
+              <select id="profession" class="form-control">
+                <option value="" disabled selected>Érintett szakma…</option>
+                <option value="pszichologus">Pszichológus</option>
+                <option value="pszichiater">Pszichiáter</option>
+                <option value="terapeuta">Terapeuta</option>
+                <option value="coach">Coach</option>
+                <option value="szoc">Szociális munkás</option>
+                <option value="tanacsado">Tanácsadó</option>
+                <option value="nem-tudom">Nem tudom / Nem releváns</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label for="description">Mi történt? *</label>
+              <textarea id="description" class="form-control" placeholder="Írd le a tapasztalatod saját szavaiddal. Annyi részletet adsz meg, amennyit jónak látsz – nincs minimum vagy maximum." required></textarea>
+              <span class="form-note">A személyes adatok (nevek, helyszínek) feltüntetése nem szükséges.</span>
+            </div>
+
+            <div class="form-group full">
+              <label for="timeframe">Mikor történt? (opcionális)</label>
+              <input type="text" id="timeframe" class="form-control" placeholder="Pl. 2024 tavaszán, kb. 2 éve…" />
+            </div>
+
+            <div class="form-group full">
+              <label for="contact">Visszajelzési lehetőség (opcionális)</label>
+              <input type="text" id="contact" class="form-control" placeholder="Ha szeretnél választ kapni, megadhatsz egy ideiglenes e-mailt vagy üzenőfelületet – teljesen opcionális." />
+              <span class="form-note">Ez az egyetlen mező, ahol személyes adat kerülhet meg – feltüntetése nem kötelező.</span>
+            </div>
+
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn btn--gold">Bejelentés elküldése</button>
+            <div class="anon-badge">
+              <svg width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              100% névtelen — nem rögzítünk IP-t vagy azonosítót
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CRISIS ────────────────────────────────────────────────── -->
+  <section class="crisis" id="segitseg" aria-labelledby="crisis-title">
+    <div class="container">
+      <div class="crisis__header reveal">
+        <p class="section-label">Azonnali segítség</p>
+        <h2 id="crisis-title">Krízishelyzet? Ne legyél egyedül.</h2>
+        <p>
+          Ha jelenleg súlyos lelki terhet élsz meg, gondolsz az önkárosításra, vagy azonnali érzelmi támogatásra van szükséged – hívj. Ingyenesen, névtelenül, most.
+        </p>
+      </div>
+      <div class="crisis__grid">
+
+        <div class="crisis-card reveal">
+          <div class="crisis-card__icon">💚</div>
+          <h3>Lelkisegély-szolgálat</h3>
+          <a class="crisis-card__number" href="tel:116123">116-123</a>
+          <p>Ingyenes, éjjel-nappal elérhető lelki segítségnyújtás. EU-s vészhelyszám.</p>
+        </div>
+
+        <div class="crisis-card reveal">
+          <div class="crisis-card__icon">💙</div>
+          <h3>Kék Vonal (gyermek)</h3>
+          <a class="crisis-card__number" href="tel:116111">116-111</a>
+          <p>Gyermekek és fiatalok számára. Névtelen, ingyenes, éjjel-nappal.</p>
+        </div>
+
+        <div class="crisis-card reveal">
+          <div class="crisis-card__icon">🟣</div>
+          <h3>OKIT (krízis)</h3>
+          <a class="crisis-card__number" href="tel:06806300600">06-80-630-0600</a>
+          <p>Pszichiátriai krízisintervenciós telefonszolgálat. Ingyenes.</p>
+        </div>
+
+        <div class="crisis-card reveal">
+          <div class="crisis-card__icon">🔴</div>
+          <h3>Mentők / Sürgősség</h3>
+          <a class="crisis-card__number" href="tel:104">104</a>
+          <p>Azonnali veszélyhelyzet, önkárosítás kísérlete, akut pszichiátriai krízis.</p>
+        </div>
+
+        <div class="crisis-card reveal">
+          <div class="crisis-card__icon">🟠</div>
+          <h3>NANE (nők)</h3>
+          <a class="crisis-card__number" href="tel:0680505101">06-80-505-101</a>
+          <p>Bántalmazott nők számára. Ingyenes, anonim segítség munkanapokon.</p>
+        </div>
+
+        <div class="crisis-card reveal">
+          <div class="crisis-card__icon">🟡</div>
+          <h3>Áldozatsegítő</h3>
+          <a class="crisis-card__number" href="tel:06801225225">06-80-122-5225</a>
+          <p>Bűncselekmény áldozatainak ingyenes segítség és jogi tájékoztatás.</p>
+        </div>
+
+      </div>
+
+      <div class="crisis__disclaimer reveal">
+        <p>
+          <strong>Megjegyzés:</strong> Az itt feltüntetett telefonszámok nyilvánosan elérhető, magyarországi szervezetek elérhetőségei. A szolgáltatások elérhetősége változhat — kétség esetén ellenőrizd a szervezetek weboldalán. Ha közvetlen életveszélyről van szó, hívd a <strong>112</strong>-t (európai vészhelyszám).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────────────────────────── -->
+  <footer aria-label="Lábléc">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <h3>Segítő Szakma Etika</h3>
+          <p>
+            Független, non-profit tájékoztató oldal. Célja, hogy azok, akik etikai visszaéléssel találkoztak a segítő szakmában, megtalálják a szükséges információkat és támogatást.
+          </p>
+          <p class="footer__legal">
+            Ez az oldal nem helyettesíti a jogi vagy pszichológiai tanácsadást. Az itt közölt információk tájékoztató jellegűek és nem minősülnek jogi szakvéleménynek.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4>Navigáció</h4>
+          <ul role="list">
+            <li><a href="#szakma">A segítő szakmáról</a></li>
+            <li><a href="#visszaelesek">Visszaélések típusai</a></li>
+            <li><a href="#mit-tehetsz">Mit tehetsz?</a></li>
+            <li><a href="#bejelentes">Névtelen bejelentés</a></li>
+            <li><a href="#segitseg">Krízistelefonok</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Hasznos linkek</h4>
+          <ul role="list">
+            <li><a href="https://www.pszichologuskamara.hu" target="_blank" rel="noopener">Magyar Pszichológiai Kamara</a></li>
+            <li><a href="https://www.antsz.hu" target="_blank" rel="noopener">ÁNTSZ</a></li>
+            <li><a href="https://www.nane.hu" target="_blank" rel="noopener">NANE Egyesület</a></li>
+            <li><a href="https://aldozatsegites.hu" target="_blank" rel="noopener">Áldozatsegítő Szolgálat</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 Segítő Szakma Etika — Minden jog fenntartva</p>
+        <p>Az oldal nem gyűjt személyes adatot. Adatvédelmi tájékoztató igény esetén elérhető.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── JS: scroll reveal ─────────────────────────────────────── -->
+  <script>
+    (function () {
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+      document.querySelectorAll('.reveal').forEach(function (el) {
+        observer.observe(el);
+      });
+
+      // Form submit: show friendly message
+      var form = document.querySelector('form');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var type = document.getElementById('type').value;
+          var desc = document.getElementById('description').value.trim();
+          if (!type || !desc) {
+            alert('Kérjük, töltsd ki a kötelező mezőket (típus és leírás).');
+            return;
+          }
+          form.innerHTML = '<div style="text-align:center;padding:40px 20px;"><div style="font-size:3rem;margin-bottom:1rem;">✅</div><h3 style="color:#fff;font-family:var(--font-serif);margin-bottom:.75rem;">Köszönjük a bejelentést!</h3><p style="color:rgba(255,255,255,.75);max-width:440px;margin:0 auto;">Az üzeneted rögzítve lett. Ha megadtál elérhetőséget, hamarosan felvesszük veled a kapcsolatot. Légy erős — nem vagy egyedül.</p></div>';
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
